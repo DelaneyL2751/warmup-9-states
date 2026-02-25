@@ -1,0 +1,15 @@
+html {
+    background-color: rgb(149, 227, 85);
+}
+.main-nav-link {
+    font-size: 20px;
+}
+.main-nav-link:hover {
+    color: rgb(255, 0, 221);
+}
+.main-nav-link:link {
+    text-decoration: none;
+}
+.main-nav-link:visited {
+    color: rgb(145, 51, 75);
+}
